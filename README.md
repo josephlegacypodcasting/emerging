@@ -1,29 +1,12 @@
-# Emerging — Newsletter Landing Page
+# Emerging — Sponsorship Landing Page
 
-Single-page sign-up for the newsletters of the Emerging podcast hosts, Ben Nichols (The 22) and Patricio Misitrano (Misitrano Consulting).
+Single page that promotes sponsorship opportunities on the Emerging podcast, hosted by Ben Nichols (The 22) and Patricio Misitrano (Misitrano Consulting). Copy comes from the Emerging sponsor deck.
 
 Static HTML, no build step: open `index.html` or deploy the folder to any static host.
 
-## Form → GoHighLevel
+## CTA
 
-On submit the page POSTs JSON to a GHL Inbound Webhook (`WEBHOOK_URL` in `index.html`):
-
-```json
-{
-  "first_name": "Jane",
-  "last_name": "Doe",
-  "full_name": "Jane Doe",
-  "email": "jane@example.com",
-  "newsletter_ben": "yes",
-  "newsletter_patricio": "yes",
-  "newsletters": "The 22 (Ben Nichols), Misitrano Consulting (Patricio Misitrano)",
-  "source": "Emerging landing page",
-  "page_url": "https://...",
-  "submitted_at": "2026-09-25T08:15:00.000Z"
-}
-```
-
-In the GHL workflow, branch on `newsletter_ben` / `newsletter_patricio` = `yes` to subscribe the contact to each list.
+The "Become a sponsor" button and the email link open a `mailto:` to `hello@emergingpodcast.co` with the subject "Sponsorship inquiry — Emerging Podcast". There is no form or webhook. The footer links to Podfollow for listeners.
 
 ## Local preview
 

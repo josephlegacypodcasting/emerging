@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Emerging Newsletters</title>
-<meta name="description" content="Get the inside game on padel, pickleball and the emerging racquets economy. Subscribe to the newsletters from Emerging hosts Ben Nichols and Patricio Misitrano.">
-<meta property="og:title" content="Emerging — Get the Inside Game">
-<meta property="og:description" content="Subscribe to the newsletters from Emerging hosts Ben Nichols and Patricio Misitrano.">
+<title>Sponsor Emerging</title>
+<meta name="description" content="Emerging is the show that calls the plays behind the fastest-growing racquet sports in the world. Put your brand in front of the operators, founders, investors and brands shaping padel and pickleball.">
+<meta property="og:title" content="Sponsor Emerging — The Racquet Sports Business Podcast">
+<meta property="og:description" content="Host-read and pre-produced sponsorships on Emerging, hosted by Ben Nichols and Patricio Misitrano.">
 <meta property="og:image" content="assets/og-cover.jpg">
 <link rel="icon" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -143,124 +143,6 @@
   }
   .card .sub { font-size: 14px; margin-bottom: 24px; }
 
-  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-  .field { margin-bottom: 14px; }
-  label.lbl {
-    display: block;
-    font-size: 12px;
-    font-weight: 500;
-    text-transform: uppercase;
-    letter-spacing: .08em;
-    margin-bottom: 6px;
-  }
-  input[type="text"], input[type="email"] {
-    width: 100%;
-    font: inherit;
-    font-size: 16px;
-    padding: 12px 14px;
-    background: #fff;
-    border: 2px solid var(--black);
-    border-radius: 0;
-    color: var(--black);
-    outline: none;
-    transition: box-shadow .15s;
-  }
-  input[type="text"]:focus, input[type="email"]:focus { box-shadow: 4px 4px 0 var(--orange); }
-  input.invalid { border-color: var(--red); box-shadow: 4px 4px 0 var(--red); }
-
-  fieldset { border: 0; margin: 10px 0 20px; }
-  legend {
-    font-size: 12px;
-    font-weight: 500;
-    text-transform: uppercase;
-    letter-spacing: .08em;
-    margin-bottom: 10px;
-  }
-
-  .nl {
-    display: grid;
-    grid-template-columns: 26px 1fr;
-    gap: 14px;
-    align-items: start;
-    padding: 14px;
-    border: 2px solid var(--black);
-    background: #fff;
-    cursor: pointer;
-    margin-bottom: 10px;
-    transition: background .15s, transform .15s;
-  }
-  .nl:hover { transform: translate(-2px, -2px); box-shadow: 4px 4px 0 var(--black); }
-  .nl:has(input:checked) { background: var(--yellow); }
-  .nl input {
-    appearance: none;
-    -webkit-appearance: none;
-    width: 26px; height: 26px;
-    border: 2px solid var(--black);
-    background: #fff;
-    display: grid;
-    place-content: center;
-    cursor: pointer;
-    margin-top: 2px;
-  }
-  .nl input::after {
-    content: "";
-    width: 12px; height: 7px;
-    border-left: 3px solid var(--black);
-    border-bottom: 3px solid var(--black);
-    transform: rotate(-45deg) translate(1px, -1px) scale(0);
-    transition: transform .12s;
-  }
-  .nl input:checked { background: var(--black); }
-  .nl input:checked::after { border-color: var(--yellow); transform: rotate(-45deg) translate(1px, -1px) scale(1); }
-  .nl input:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
-  .nl .name {
-    font-family: var(--display);
-    font-size: 24px;
-    line-height: 1.05;
-    text-transform: uppercase;
-    display: block;
-  }
-  .nl .by { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; display: block; margin: 2px 0 4px; }
-  .nl .desc { font-size: 13px; display: block; }
-
-  button {
-    width: 100%;
-    font-family: var(--display);
-    font-size: 28px;
-    text-transform: uppercase;
-    letter-spacing: .02em;
-    padding: 14px 20px 12px;
-    color: var(--black);
-    background: var(--yellow);
-    border: 3px solid var(--black);
-    box-shadow: 6px 6px 0 var(--black);
-    cursor: pointer;
-    transition: transform .1s, box-shadow .1s, background .15s;
-  }
-  button:hover { background: #fff; }
-  button:active { transform: translate(4px, 4px); box-shadow: 2px 2px 0 var(--black); }
-  button:disabled { opacity: .6; cursor: progress; }
-
-  .error { color: var(--red); font-size: 13px; font-weight: 500; min-height: 20px; margin-top: 12px; }
-  .fine { font-size: 11px; margin-top: 8px; opacity: .75; }
-
-  .success { display: none; text-align: left; }
-  .success h2 { font-size: 56px; }
-  .success p { margin: 10px 0 20px; }
-  .success a {
-    display: inline-block;
-    font-weight: 500;
-    text-transform: uppercase;
-    letter-spacing: .06em;
-    font-size: 13px;
-    color: var(--cream);
-    background: var(--black);
-    padding: 10px 14px;
-    text-decoration: none;
-  }
-  .success a:hover { background: var(--red); }
-  .card.done form { display: none; }
-  .card.done .success { display: block; }
 
   footer {
     grid-column: 1 / -1;
@@ -280,6 +162,71 @@
   }
   footer a:hover { color: var(--yellow); }
 
+  /* ---------- Sponsorship content ---------- */
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin-top: 20px;
+    max-width: 34em;
+  }
+  .stat {
+    background: var(--black);
+    color: var(--cream);
+    padding: 12px 14px;
+  }
+  .stat b {
+    display: block;
+    font-family: var(--display);
+    font-weight: 400;
+    font-size: 34px;
+    line-height: 1;
+    color: var(--yellow);
+  }
+  .stat span { display: block; font-size: 12px; line-height: 1.4; margin-top: 6px; }
+
+  .opt {
+    padding: 14px;
+    border: 2px solid var(--black);
+    background: #fff;
+    margin-bottom: 10px;
+  }
+  .opt .name {
+    font-family: var(--display);
+    font-size: 24px;
+    line-height: 1.05;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 4px;
+  }
+  .opt .desc { font-size: 13px; display: block; }
+  .opt.hl { background: var(--yellow); }
+
+  .details { list-style: none; margin: 4px 0 20px; font-size: 13px; }
+  .details li { padding-left: 18px; position: relative; margin-bottom: 4px; }
+  .details li::before { content: "→"; position: absolute; left: 0; }
+
+  a.cta {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    font-family: var(--display);
+    font-size: 28px;
+    text-transform: uppercase;
+    letter-spacing: .02em;
+    padding: 14px 20px 12px;
+    color: var(--black);
+    background: var(--yellow);
+    border: 3px solid var(--black);
+    box-shadow: 6px 6px 0 var(--black);
+    transition: transform .1s, box-shadow .1s, background .15s;
+  }
+  a.cta:hover { background: #fff; }
+  a.cta:active { transform: translate(4px, 4px); box-shadow: 2px 2px 0 var(--black); }
+  a.cta:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+  .mail { font-size: 13px; margin-top: 14px; text-align: center; }
+  .mail a { color: var(--black); font-weight: 500; }
+
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 
   @media (max-width: 900px) {
@@ -289,8 +236,9 @@
     .card { box-shadow: 8px 8px 0 var(--black); padding: 28px 18px 22px; }
   }
   @media (max-width: 440px) {
-    .row { grid-template-columns: 1fr; gap: 0; }
     .card h2 { font-size: 34px; }
+    .stat b { font-size: 28px; }
+    a.cta { font-size: 24px; }
   }
   @media (prefers-reduced-motion: reduce) {
     * { transition: none !important; }
@@ -303,157 +251,55 @@
   <section>
     <div class="logo"><img src="assets/logo.webp" alt="Emerging" width="1000" height="363"></div>
     <br>
-    <span class="kicker">The Racquet Sports Rise</span>
-    <h1>Get the<br><span class="hl">inside game</span></h1>
+    <span class="kicker">Now booking sponsors</span>
+    <h1>Get your brand<br>in the <span class="hl">inside game</span></h1>
     <p class="lede">
-      Emerging goes behind the deals, the clubs and the culture of the fastest-growing racquet sports in the world.
-      Sign up once and get both hosts' newsletters: the biggest bets, the loudest opinions, and the real lessons, straight to your inbox.
+      Emerging is the show that calls the plays behind the fastest-growing racquet sports in the world:
+      a culture-forward podcast about the business behind padel, pickleball and the wider racquet sports boom,
+      hosted by Ben Nichols and Patricio Misitrano. Built to reach the operators, founders, investors and brands shaping what comes next.
     </p>
+    <div class="stats">
+      <div class="stat"><b>24.3M</b><span>Americans played pickleball in 2025</span></div>
+      <div class="stat"><b>+14.5%</b><span>U.S. padel participation growth (SFIA 2026)</span></div>
+      <div class="stat"><b>19.4M</b><span>Padel players worldwide, across 20,900+ clubs</span></div>
+      <div class="stat"><b>2×</b><span>Long-form episodes a month, plus short-form clips</span></div>
+    </div>
     <ul class="sports">
-      <li>Padel</li><li>Pickleball</li><li>Founders</li><li>Operators</li><li>Investors</li>
+      <li>Club owners</li><li>Founders</li><li>Brand executives</li><li>Investors</li><li>Operators</li>
     </ul>
   </section>
 
-  <section class="card" id="card" aria-live="polite">
-    <form id="signup" novalidate>
-      <h2>Join the newsletters</h2>
-      <p class="sub">Free. No spam. Unsubscribe anytime.</p>
+  <section class="card" id="card">
+    <h2>Sponsor Emerging</h2>
+    <p class="sub">Choose a host-read integration or bring your own finished ad creative.</p>
 
-      <div class="row">
-        <div class="field">
-          <label class="lbl" for="first_name">First name</label>
-          <input type="text" id="first_name" name="first_name" autocomplete="given-name" required>
-        </div>
-        <div class="field">
-          <label class="lbl" for="last_name">Last name</label>
-          <input type="text" id="last_name" name="last_name" autocomplete="family-name" required>
-        </div>
-      </div>
-      <div class="field">
-        <label class="lbl" for="email">Email</label>
-        <input type="email" id="email" name="email" autocomplete="email" inputmode="email" required>
-      </div>
-
-      <fieldset>
-        <legend>Subscribe me to</legend>
-        <label class="nl">
-          <input type="checkbox" name="newsletter_ben" value="yes" checked>
-          <span>
-            <span class="name">The 22</span>
-            <span class="by">by Ben Nichols</span>
-            <span class="desc">[Newsletter description — confirm with client]</span>
-          </span>
-        </label>
-        <label class="nl">
-          <input type="checkbox" name="newsletter_patricio" value="yes" checked>
-          <span>
-            <span class="name">Misitrano Consulting</span>
-            <span class="by">by Patricio Misitrano</span>
-            <span class="desc">[Newsletter description — confirm with client]</span>
-          </span>
-        </label>
-      </fieldset>
-
-      <!-- Honeypot: bots fill it, humans never see it -->
-      <label class="sr" aria-hidden="true">Leave this empty <input type="text" name="company_site" tabindex="-1" autocomplete="off"></label>
-
-      <button type="submit" id="submit">Sign me up</button>
-      <p class="error" id="error" role="alert"></p>
-      <p class="fine">By signing up you agree to receive emails from the newsletters you selected.</p>
-    </form>
-
-    <div class="success">
-      <h2>You're in.</h2>
-      <p>Thanks, <strong id="thanks-name">friend</strong>. Keep an eye on your inbox, your first issue is on its way.</p>
-      <a href="https://podfollow.com/emerging/view" target="_blank" rel="noopener">Listen to Emerging on your favorite app →</a>
+    <div class="opt hl">
+      <span class="name">Host-read sponsorship</span>
+      <span class="desc">Get your brand directly into the conversation with a host-read ad from Ben and Patricio, delivered in their own voices and style.</span>
     </div>
+    <div class="opt">
+      <span class="name">Pre-produced ad</span>
+      <span class="desc">Provide a finished audio ad for insertion into the show.</span>
+    </div>
+
+    <ul class="details">
+      <li>Pre-roll, mid-roll or post-roll placement</li>
+      <li>Single-episode or multi-episode packages</li>
+      <li>Flat-fee pricing, available on request</li>
+    </ul>
+
+    <a class="cta" id="cta" href="mailto:hello@emergingpodcast.co?subject=Sponsorship%20inquiry%20%E2%80%94%20Emerging%20Podcast">Become a sponsor</a>
+    <p class="mail">Or email us at <a href="mailto:hello@emergingpodcast.co?subject=Sponsorship%20inquiry%20%E2%80%94%20Emerging%20Podcast">hello@emergingpodcast.co</a></p>
   </section>
 
   <footer>
     <span>© <span id="yr"></span> Emerging Podcast</span>
-    <a href="https://www.youtube.com/@Emerging_Podcast" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://podfollow.com/emerging/view" target="_blank" rel="noopener">Listen to Emerging →</a>
   </footer>
 </main>
 
 <script>
-  // ---- GHL inbound webhook (Workflow trigger). One request carries both opt-ins;
-  //      branch in the workflow on newsletter_ben / newsletter_patricio = "yes". ----
-  const WEBHOOK_URL = "https://services.leadconnectorhq.com/hooks/N76tTRpToZGqrqgrMSLh/webhook-trigger/li9M89sgoilKdOVfPxfU";
-  const NEWSLETTERS = {
-    newsletter_ben: "The 22 (Ben Nichols)",
-    newsletter_patricio: "Misitrano Consulting (Patricio Misitrano)"
-  };
-
   document.getElementById("yr").textContent = new Date().getFullYear();
-
-  const form = document.getElementById("signup");
-  const errorEl = document.getElementById("error");
-  const btn = document.getElementById("submit");
-  const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-
-  async function send(data) {
-    const res = await fetch(WEBHOOK_URL, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(data),
-      keepalive: true
-    });
-    if (!res.ok) throw new Error("Webhook responded " + res.status);
-  }
-
-  form.addEventListener("submit", async (e) => {
-    e.preventDefault();
-    errorEl.textContent = "";
-    form.querySelectorAll(".invalid").forEach(el => el.classList.remove("invalid"));
-
-    if (form.company_site.value) return; // bot
-
-    const first = form.first_name.value.trim();
-    const last = form.last_name.value.trim();
-    const email = form.email.value.trim();
-    const bad = [];
-    if (!first) bad.push(form.first_name);
-    if (!last) bad.push(form.last_name);
-    if (!emailRe.test(email)) bad.push(form.email);
-    if (bad.length) {
-      bad.forEach(el => el.classList.add("invalid"));
-      bad[0].focus();
-      errorEl.textContent = "Please fill in your first name, last name and a valid email.";
-      return;
-    }
-
-    const selected = Object.keys(NEWSLETTERS).filter(k => form[k].checked);
-    if (!selected.length) {
-      errorEl.textContent = "Pick at least one newsletter.";
-      return;
-    }
-
-    btn.disabled = true;
-    btn.textContent = "Signing you up…";
-
-    const payload = {
-      first_name: first,
-      last_name: last,
-      full_name: first + " " + last,
-      email,
-      newsletter_ben: form.newsletter_ben.checked ? "yes" : "no",
-      newsletter_patricio: form.newsletter_patricio.checked ? "yes" : "no",
-      newsletters: selected.map(k => NEWSLETTERS[k]).join(", "),
-      source: "Emerging landing page",
-      page_url: location.href,
-      submitted_at: new Date().toISOString()
-    };
-
-    try {
-      await send(payload);
-      document.getElementById("thanks-name").textContent = first;
-      document.getElementById("card").classList.add("done");
-    } catch (err) {
-      errorEl.textContent = "Something went wrong. Please try again in a moment.";
-      btn.disabled = false;
-      btn.textContent = "Sign me up";
-    }
-  });
 </script>
 </body>
 </html>
