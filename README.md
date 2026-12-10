@@ -6,7 +6,7 @@ Static HTML, no build step: open `index.html` or deploy the folder to any static
 
 ## CTA
 
-The "Become a sponsor" button and the email link open a `mailto:` to `hello@emergingpodcast.co` with the subject "Sponsorship inquiry — Emerging Podcast". There is no form or webhook. The footer links to Podfollow for listeners.
+The "Connect to learn more" button and the email link open a `mailto:` to `hello@emergingpodcast.co` with the subject "Sponsorship inquiry — Emerging Podcast". There is no form or webhook. The footer links to Podfollow for listeners.
 
 ## Local preview
 
